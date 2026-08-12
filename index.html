@@ -717,17 +717,6 @@
             min-height: 120px;
         }
 
-        .form-success {
-            display: none;
-            background: #DEF7EC;
-            color: #03543F;
-            padding: 16px;
-            border-radius: 4px;
-            margin-top: 16px;
-            font-size: 0.875rem;
-            text-align: center;
-        }
-
         /* Footer */
         .footer {
             background-color: var(--navy-dark);
@@ -940,35 +929,30 @@
             </div>
 
             <div class="activities-grid">
-                <!-- Card 1 -->
                 <div class="activity-card">
                     <span class="activity-num">01</span>
                     <i data-lucide="globe" class="activity-icon"></i>
                     <h3 class="activity-title">IMPORT-EXPORT</h3>
                     <p class="activity-desc">Accompagnement complet dans les opérations d'importation et d'exportation de marchandises en conformité réglementaire.</p>
                 </div>
-                <!-- Card 2 -->
                 <div class="activity-card">
                     <span class="activity-num">02</span>
                     <i data-lucide="sprout" class="activity-icon"></i>
                     <h3 class="activity-title">NÉGOCE DE PRODUITS TROPICAUX</h3>
                     <p class="activity-desc">Achat, commercialisation et sourcing de produits agricoles et tropicaux béninois de haute qualité.</p>
                 </div>
-                <!-- Card 3 -->
                 <div class="activity-card">
                     <span class="activity-num">03</span>
                     <i data-lucide="truck" class="activity-icon"></i>
                     <h3 class="activity-title">TRANSPORT & LOGISTIQUE</h3>
                     <p class="activity-desc">Solutions de transport routier et maritime, gestion du fret, acheminement sécurisé et suivi des flux.</p>
                 </div>
-                <!-- Card 4 -->
                 <div class="activity-card">
                     <span class="activity-num">04</span>
                     <i data-lucide="briefcase" class="activity-icon"></i>
                     <h3 class="activity-title">PRESTATIONS DE SERVICES</h3>
                     <p class="activity-desc">Services sur-mesure pour faciliter l'exécution de vos opérations commerciales et industrielles sur le terrain.</p>
                 </div>
-                <!-- Card 5 -->
                 <div class="activity-card">
                     <span class="activity-num">05</span>
                     <i data-lucide="layers" class="activity-icon"></i>
@@ -989,7 +973,6 @@
             </div>
 
             <div class="products-grid">
-                <!-- Product 1 -->
                 <div class="product-card">
                     <img src="raw-cashew-nut-226.jpg" alt="Noix de Cajou" class="product-image">
                     <div class="product-content">
@@ -998,7 +981,6 @@
                         <a href="#contact" class="product-link">En savoir plus <i data-lucide="chevron-right" size="16"></i></a>
                     </div>
                 </div>
-                <!-- Product 2 -->
                 <div class="product-card">
                     <img src="noix_Karite-1024x576-1.jpg" alt="Karité" class="product-image">
                     <div class="product-content">
@@ -1007,7 +989,6 @@
                         <a href="#contact" class="product-link">En savoir plus <i data-lucide="chevron-right" size="16"></i></a>
                     </div>
                 </div>
-                <!-- Product 3 -->
                 <div class="product-card">
                     <img src="35_picture-default.jpg" alt="Soja" class="product-image">
                     <div class="product-content">
@@ -1016,7 +997,6 @@
                         <a href="#contact" class="product-link">En savoir plus <i data-lucide="chevron-right" size="16"></i></a>
                     </div>
                 </div>
-                <!-- Product 4 -->
                 <div class="product-card">
                     <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=600&q=80" alt="Ananas" class="product-image">
                     <div class="product-content">
@@ -1025,7 +1005,6 @@
                         <a href="#contact" class="product-link">En savoir plus <i data-lucide="chevron-right" size="16"></i></a>
                     </div>
                 </div>
-                <!-- Product 5 -->
                 <div class="product-card">
                     <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=80" alt="Riz" class="product-image">
                     <div class="product-content">
@@ -1034,7 +1013,6 @@
                         <a href="#contact" class="product-link">En savoir plus <i data-lucide="chevron-right" size="16"></i></a>
                     </div>
                 </div>
-                <!-- Product 6 -->
                 <div class="product-card">
                     <img src="arachides-graines.jpg" alt="Arachide" class="product-image">
                     <div class="product-content">
@@ -1043,7 +1021,6 @@
                         <a href="#contact" class="product-link">En savoir plus <i data-lucide="chevron-right" size="16"></i></a>
                     </div>
                 </div>
-                <!-- Product 7 -->
                 <div class="product-card">
                     <img src="Fleur-de-coton.jpg" alt="Coton" class="product-image">
                     <div class="product-content">
@@ -1052,7 +1029,6 @@
                         <a href="#contact" class="product-link">En savoir plus <i data-lucide="chevron-right" size="16"></i></a>
                     </div>
                 </div>
-                <!-- Product 8 -->
                 <div class="product-card">
                     <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=600&q=80" alt="Autres Produits Tropicaux" class="product-image">
                     <div class="product-content">
@@ -1284,32 +1260,29 @@
                 </div>
 
                 <div>
-                    <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+                    <!-- Formulaire de contact fonctionnel avec Formspree -->
+                    <form class="contact-form" action="https://formspree.io/f/mpparlrz" method="POST">
                         <div class="form-group">
                             <label class="form-label" for="nom">Nom complet</label>
-                            <input type="text" id="nom" class="form-input" required placeholder="Ex: Jean Dupont">
+                            <input type="text" id="nom" name="nom" class="form-input" required placeholder="Ex: Jean Dupont">
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="phone">Téléphone</label>
-                            <input type="tel" id="phone" class="form-input" required placeholder="Ex: +229 01 00 00 00 00">
+                            <input type="tel" id="phone" name="telephone" class="form-input" required placeholder="Ex: +229 01 00 00 00 00">
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="email">Adresse e-mail</label>
-                            <input type="email" id="email" class="form-input" required placeholder="Ex: contact@exemple.com">
+                            <input type="email" id="email" name="_replyto" class="form-input" required placeholder="Ex: contact@exemple.com">
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="objet">Objet</label>
-                            <input type="text" id="objet" class="form-input" required placeholder="Ex: Demande de cotation / Partenariat">
+                            <input type="text" id="objet" name="objet" class="form-input" required placeholder="Ex: Demande de cotation / Partenariat">
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="message">Votre message</label>
-                            <textarea id="message" class="form-textarea" required placeholder="Précisez votre demande..."></textarea>
+                            <textarea id="message" name="message" class="form-textarea" required placeholder="Précisez votre demande..."></textarea>
                         </div>
                         <button type="submit" class="btn btn-primary" style="width: 100%;">ENVOYER LE MESSAGE</button>
-                        
-                        <div class="form-success" id="formSuccess">
-                            ✓ Votre message a été transmis avec succès. Notre équipe vous recontactera très rapidement.
-                        </div>
                     </form>
                 </div>
             </div>
@@ -1384,17 +1357,6 @@
                 navMenu.classList.remove('active');
             });
         });
-
-        // Validation & Gestion du Formulaire
-        function handleFormSubmit(event) {
-            event.preventDefault();
-            const successMsg = document.getElementById('formSuccess');
-            successMsg.style.display = 'block';
-            document.getElementById('contactForm').reset();
-            setTimeout(() => {
-                successMsg.style.display = 'none';
-            }, 6000);
-        }
     </script>
 </body>
 </html>
